@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "warband",
+  "version": "${version}",
+  "name": "Warband",
+  "description": "Lightweight PvP bots for scripted SMPs: combat, teams, kits, spawners, goat horn marching.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.warband.Warband"] },
+  "mixins": ["warband.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
